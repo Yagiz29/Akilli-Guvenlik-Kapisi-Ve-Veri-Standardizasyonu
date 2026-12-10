@@ -5,7 +5,7 @@
 
 kullaniciTuru=input("Kullanıcı türünü giriniz (Yönetici/Personel)")
 guvenlikDerecesi=int(input("Lütfen güvenlik derecenizi giriniz"))
-temiz_rol=kullaniciTuru.lower()
+temiz_rol=kullaniciTuru.lower();
 if temiz_rol=="yönetici":
     print("Erişim izni verildi. Hoş Geldiniz Sayın Yönetici.")
 elif temiz_rol=="personel":
