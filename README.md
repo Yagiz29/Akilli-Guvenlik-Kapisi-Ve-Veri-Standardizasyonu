@@ -1,0 +1,1 @@
+# Akilli-Guvenlik-Kapisi-Ve-Veri-Standardizasyonu
